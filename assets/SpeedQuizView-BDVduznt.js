@@ -1,0 +1,1 @@
+import{T as e}from"./TimedWordRound-DvYWjl3x.js";import{d as o,l as r,o as t}from"./index-DjlvI-jM.js";import"./useWakeLock-BjABFJYZ.js";import"./useGameClock-06HMw3Vf.js";const d=o({__name:"SpeedQuizView",setup(p){return(a,m)=>(t(),r(e,{"game-type":"speedQuiz"}))}});export{d as default};
