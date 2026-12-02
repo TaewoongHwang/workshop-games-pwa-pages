@@ -1,0 +1,1 @@
+import{T as o}from"./TimedWordRound-CjfZI9tz.js";import{d as e,l as t,o as r}from"./index-CIIbJYF8.js";import"./useWakeLock-T7SuhNgw.js";import"./useGameClock-D4L5WNaf.js";const _=e({__name:"TabooView",setup(a){return(m,p)=>(r(),t(o,{"game-type":"taboo"}))}});export{_ as default};
